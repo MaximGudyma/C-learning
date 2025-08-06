@@ -9,7 +9,7 @@ public:
 	}
 	A(const A& other) {
 		a = other.a;
-		std::cout << a << "'s CC called\n"
+		std::cout << a << "'s CC called\n";
 	}
 };
 
@@ -24,4 +24,4 @@ int main() {
 	v.push_back(5);
 
 	return 0;
-}
+} 
